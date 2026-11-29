@@ -5,13 +5,58 @@
 <link>https://www.telegraph.co.uk/</link>
 <description>Latest stories from The Telegraph daily-news sitemap, converted to RSS. Source: https://www.telegraph.co.uk/custom/daily-news/sitemap.xml</description>
 <language>en</language>
-<lastBuildDate>Sat, 28 Nov 2026 17:55:52 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 22:44:07 +0000</lastBuildDate>
 <atom:link href="https://cdn.jsdelivr.net/gh/DelayRelease/telegraph-daily-news-rss@main/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>England v New Zealand live: Score and latest Nations Championship updates</title>
+<title>King Charles invites Prince Harry to secret Balmoral summit in bid to stay on ‘good terms’</title>
+<link>https://www.telegraph.co.uk/news/2026/11/28/king-charles-invites-prince-harry-to-secret-balmoral-summit/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/28/king-charles-invites-prince-harry-to-secret-balmoral-summit/</guid>
+<pubDate>Sat, 28 Nov 2026 22:44:07 +0000</pubDate>
+<category>King Charles III</category>
+<category>Prince Harry</category>
+<category>Prince Harry and Meghan Markle</category>
+<category>Balmoral</category>
+<category>Scotland</category>
+<category>News</category>
+<category>Royal Family</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Strictly Come Dancing 2026, week 10 recap: Delta Goodrem and Lacey Turner top the leaderboard</title>
+<link>https://www.telegraph.co.uk/tv/2026/11/28/strictly-come-dancing-saturday-recap/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/tv/2026/11/28/strictly-come-dancing-saturday-recap/</guid>
+<pubDate>Sat, 28 Nov 2026 22:21:26 +0000</pubDate>
+<category>Strictly Come Dancing</category>
+<category>Anton du Beke</category>
+<category>Craig Revel Horwood</category>
+<category>Dani Dyer</category>
+<category>Culture</category>
+<category>Television</category>
+<category>Television Editor&#x27;s Choice</category>
+<category>Live Priority</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Children’s lack of books ‘saddens me deeply’, says Queen</title>
+<link>https://www.telegraph.co.uk/news/2026/11/28/childrens-lack-of-books-saddens-me-deeply-says-queen/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/28/childrens-lack-of-books-saddens-me-deeply-says-queen/</guid>
+<pubDate>Sat, 28 Nov 2026 22:00:00 +0000</pubDate>
+<category>The Royal Family</category>
+<category>Queen Camilla</category>
+<category>Children</category>
+<category>Christmas Books</category>
+<category>Education News</category>
+<category>News</category>
+<category>Royal Family</category>
+<category>Sunday Telegraph News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>New Zealand batter unruly England to earn revenge in Nations Championship</title>
 <link>https://www.telegraph.co.uk/rugby-union/2026/11/28/england-v-new-zealand-live-score-nations-championship/</link>
 <guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/11/28/england-v-new-zealand-live-score-nations-championship/</guid>
-<pubDate>Sat, 28 Nov 2026 17:55:52 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 21:12:07 +0000</pubDate>
 <category>Rugby Nations Championship</category>
 <category>England Rugby Union Team</category>
 <category>New Zealand Rugby Union Team</category>
@@ -22,10 +67,181 @@
 <category>Live Priority</category>
 </item>
 <item>
-<title>Man Utd humiliated by Brentford on nightmare home debut for Pochettino</title>
+<title>Burnham’s veterans tsar attacks Troubles Bill</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/burnhams-veterans-tsar-attacks-troubles-bill/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/burnhams-veterans-tsar-attacks-troubles-bill/</guid>
+<pubDate>Sat, 28 Nov 2026 21:01:08 +0000</pubDate>
+<category>Northern Ireland</category>
+<category>Bloody Sunday</category>
+<category>Terrorism</category>
+<category>British Army</category>
+<category>United Kingdom Special Forces</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Sunday Telegraph News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Jim Ratcliffe fails in bid to replace Army Land Rovers</title>
+<link>https://www.telegraph.co.uk/business/2026/11/28/jim-ratcliffe-fails-in-bid-to-replace-army-land-rovers/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/business/2026/11/28/jim-ratcliffe-fails-in-bid-to-replace-army-land-rovers/</guid>
+<pubDate>Sat, 28 Nov 2026 20:59:50 +0000</pubDate>
+<category>British Army</category>
+<category>Jaguar Land Rover</category>
+<category>Ineos</category>
+<category>Sir Jim Ratcliffe</category>
+<category>Ministry of Defence</category>
+<category>Business</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Badenoch backs petition to reject EU reset deal</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/conservatives-kemi-badenoch-petition-reject-eu-reset-deal/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/conservatives-kemi-badenoch-petition-reject-eu-reset-deal/</guid>
+<pubDate>Sat, 28 Nov 2026 20:54:54 +0000</pubDate>
+<category>Kemi Badenoch</category>
+<category>Conservative Party</category>
+<category>European Union</category>
+<category>Brexit</category>
+<category>Andy Burnham</category>
+<category>House of Commons</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>The scale of Burnham’s EU surrender beggars belief</title>
+<link>https://www.telegraph.co.uk/opinion/2026/11/28/the-scale-of-burnhams-eu-surrender-beggars-belief/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/opinion/2026/11/28/the-scale-of-burnhams-eu-surrender-beggars-belief/</guid>
+<pubDate>Sat, 28 Nov 2026 20:51:19 +0000</pubDate>
+<category>European Union</category>
+<category>Andy Burnham</category>
+<category>Brexit</category>
+<category>Labour Party</category>
+<category>Opinion</category>
+<category>Telegraph View</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Dogs and cats lose ‘essential’ painkiller in Burnham’s EU reset</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/dogs-cats-lose-essential-painkiller-burnham-eu-reset-deal/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/dogs-cats-lose-essential-painkiller-burnham-eu-reset-deal/</guid>
+<pubDate>Sat, 28 Nov 2026 20:50:15 +0000</pubDate>
+<category>Andy Burnham</category>
+<category>European Union</category>
+<category>Dogs</category>
+<category>Labour Party</category>
+<category>Cats</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Sunday Telegraph News</category>
+<category>Top Story</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Marcus Smith’s slip was pure slapstick to sum up England’s night of horror</title>
+<link>https://www.telegraph.co.uk/rugby-union/2026/11/28/marcus-smith-slip-pure-slapstick-sum-up-englands-horror/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/11/28/marcus-smith-slip-pure-slapstick-sum-up-englands-horror/</guid>
+<pubDate>Sat, 28 Nov 2026 20:42:34 +0000</pubDate>
+<category>England Rugby Union Team</category>
+<category>New Zealand Rugby Union Team</category>
+<category>Marcus Smith</category>
+<category>Rugby Nations Championship</category>
+<category>Rugby Union</category>
+<category>Sport</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Military cuts laser cannon programme</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/military-cuts-laser-cannon-programme/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/military-cuts-laser-cannon-programme/</guid>
+<pubDate>Sat, 28 Nov 2026 20:34:58 +0000</pubDate>
+<category>Defence industry</category>
+<category>Drones (aircraft)</category>
+<category>John Healey</category>
+<category>Ministry of Defence</category>
+<category>National security</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Earthquake shatters windows at Los Angeles airport</title>
+<link>https://www.telegraph.co.uk/world-news/2026/11/28/earthquake-shatters-windows-at-los-angeles-airport/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/11/28/earthquake-shatters-windows-at-los-angeles-airport/</guid>
+<pubDate>Sat, 28 Nov 2026 20:06:06 +0000</pubDate>
+<category>Los Angeles</category>
+<category>Earthquake</category>
+<category>California</category>
+<category>World News</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Pochettino: Our history will not save us from relegation</title>
+<link>https://www.telegraph.co.uk/football/2026/11/28/pochettino-our-history-will-not-save-us-from-relegation/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/28/pochettino-our-history-will-not-save-us-from-relegation/</guid>
+<pubDate>Sat, 28 Nov 2026 19:45:48 +0000</pubDate>
+<category>Manchester United FC</category>
+<category>Premier League</category>
+<category>Mauricio Pochettino</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Qatar Grand Prix: Russell beats frustrated Antonelli to pole</title>
+<link>https://www.telegraph.co.uk/formula-1/2026/11/28/qatar-grand-prix-2026-qualifying-f1-live-latest-updates/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/formula-1/2026/11/28/qatar-grand-prix-2026-qualifying-f1-live-latest-updates/</guid>
+<pubDate>Sat, 28 Nov 2026 19:41:59 +0000</pubDate>
+<category>F1 live</category>
+<category>Formula 1 Grand Prix</category>
+<category>Qatar</category>
+<category>George Russell</category>
+<category>Lewis Hamilton</category>
+<category>Max Verstappen</category>
+<category>Apple News free</category>
+<category>Formula 1</category>
+<category>Sport</category>
+<category>US content</category>
+</item>
+<item>
+<title>Gaffe-prone United keeper Lammens needs taking out of the firing line</title>
+<link>https://www.telegraph.co.uk/football/2026/11/28/gaffe-prone-lammens-needs-taking-out-of-firing-line/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/28/gaffe-prone-lammens-needs-taking-out-of-firing-line/</guid>
+<pubDate>Sat, 28 Nov 2026 19:39:19 +0000</pubDate>
+<category>Manchester United FC</category>
+<category>Mauricio Pochettino</category>
+<category>Brentford FC</category>
+<category>Premier League</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>When it rains, New Zealand still play – England do not</title>
+<link>https://www.telegraph.co.uk/rugby-union/2026/11/28/when-it-rains-new-zealand-still-play-england-do-not/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/11/28/when-it-rains-new-zealand-still-play-england-do-not/</guid>
+<pubDate>Sat, 28 Nov 2026 19:33:48 +0000</pubDate>
+<category>England Rugby Union Team</category>
+<category>New Zealand Rugby Union Team</category>
+<category>Rugby Nations Championship</category>
+<category>Rugby Union</category>
+<category>Sport</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Pochettino’s first home game turns into a slaughter</title>
 <link>https://www.telegraph.co.uk/football/2026/11/28/man-utd-vs-brentford-live-score-updates-leeds-coventry/</link>
 <guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/28/man-utd-vs-brentford-live-score-updates-leeds-coventry/</guid>
-<pubDate>Sat, 28 Nov 2026 17:54:23 +0000</pubDate>
+<pubDate>Sat, 28 Nov 2026 19:15:33 +0000</pubDate>
 <category>Manchester United FC</category>
 <category>Brentford FC</category>
 <category>Coventry City FC</category>
@@ -38,6 +254,135 @@
 <category>US content</category>
 <category>Football live blog</category>
 <category>Live Priority</category>
+</item>
+<item>
+<title>Influencers accuse Treasury of not releasing Healey interview</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/influencers-accuse-treasury-of-blocking-healey-interview/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/influencers-accuse-treasury-of-blocking-healey-interview/</guid>
+<pubDate>Sat, 28 Nov 2026 19:13:36 +0000</pubDate>
+<category>John Healey</category>
+<category>Social media</category>
+<category>Online influencers</category>
+<category>HM Treasury</category>
+<category>Financial Conduct Authority</category>
+<category>Andy Burnham</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Burnham’s Brexit reset ‘gives EU companies unfair advantage over British firms’</title>
+<link>https://www.telegraph.co.uk/politics/2026/11/28/burnham-brexit-reset-eu-advantage-over-british-firms/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/28/burnham-brexit-reset-eu-advantage-over-british-firms/</guid>
+<pubDate>Sat, 28 Nov 2026 19:13:09 +0000</pubDate>
+<category>European Union</category>
+<category>Brexit</category>
+<category>Andy Burnham</category>
+<category>British Steel</category>
+<category>Net Zero</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>The best Black Friday Christmas deals for 2026, from toys to trees</title>
+<link>https://www.telegraph.co.uk/recommended/christmas/christmas-black-friday-deals/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/recommended/christmas/christmas-black-friday-deals/</guid>
+<pubDate>Sat, 28 Nov 2026 19:00:00 +0000</pubDate>
+<category>Christmas</category>
+<category>Black Friday</category>
+<category>Amazon Black Friday</category>
+<category>Reviews</category>
+<category>Recommended</category>
+<category>Christmas</category>
+<category>Special exclusion</category>
+<category>Black Friday deals</category>
+<category>Buying Guide</category>
+<category>Recommended</category>
+</item>
+<item>
+<title>Is the world fast reaching ‘Peak Summit’?</title>
+<link>https://www.telegraph.co.uk/news/2026/11/28/is-the-world-fast-reaching-peak-summit/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/28/is-the-world-fast-reaching-peak-summit/</guid>
+<pubDate>Sat, 28 Nov 2026 18:58:25 +0000</pubDate>
+<category>Indonesia</category>
+<category>The Commonwealth</category>
+<category>Nato (North Atlantic Treaty Organization)</category>
+<category>Donald Trump</category>
+<category>Shenzhen</category>
+<category>China</category>
+<category>News</category>
+<category>Opinion</category>
+<category>Comment</category>
+</item>
+<item>
+<title>England v New Zealand player ratings: Fin Smith lacks magic in sloppy defeat</title>
+<link>https://www.telegraph.co.uk/rugby-union/2026/11/28/england-v-new-zealand-player-ratings-finals-weekend/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/11/28/england-v-new-zealand-player-ratings-finals-weekend/</guid>
+<pubDate>Sat, 28 Nov 2026 18:50:05 +0000</pubDate>
+<category>England Rugby Union Team</category>
+<category>New Zealand Rugby Union Team</category>
+<category>Rugby Nations Championship</category>
+<category>Steve Borthwick</category>
+<category>Twickenham Stadium</category>
+<category>Rugby Union</category>
+<category>Sport</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Frank Lampard goads Leeds fans with Derby reference after Coventry lose 3-0</title>
+<link>https://www.telegraph.co.uk/football/2026/11/28/frank-lampard-goads-leeds-fans-with-derby-ref-coventry-lose/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/28/frank-lampard-goads-leeds-fans-with-derby-ref-coventry-lose/</guid>
+<pubDate>Sat, 28 Nov 2026 18:39:47 +0000</pubDate>
+<category>Coventry City FC</category>
+<category>Frank Lampard</category>
+<category>Leeds United FC</category>
+<category>Premier League</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Grandma Grinch Gina Walker: Christmas light row was ‘stupid accident’</title>
+<link>https://www.telegraph.co.uk/news/2026/11/28/grandma-grinch-christmas-light-row-stupid-accident/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/28/grandma-grinch-christmas-light-row-stupid-accident/</guid>
+<pubDate>Sat, 28 Nov 2026 18:05:08 +0000</pubDate>
+<category>Christmas lights</category>
+<category>Christmas</category>
+<category>Middlesbrough</category>
+<category>News</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Health workers killed in ‘direct hit’ on MSF clinic in Gaza</title>
+<link>https://www.telegraph.co.uk/world-news/2026/11/28/health-workers-killed-direct-hit-msf-clinic-gaza/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/11/28/health-workers-killed-direct-hit-msf-clinic-gaza/</guid>
+<pubDate>Sat, 28 Nov 2026 18:03:08 +0000</pubDate>
+<category>Israel Defence Forces (IDF)</category>
+<category>Israel-Hamas War</category>
+<category>Gaza</category>
+<category>Hamas</category>
+<category>World Health Organisation</category>
+<category>World News</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Elon Musk’s SpaceX plan could ruin the night sky, warns Royal Astronomical Society</title>
+<link>https://www.telegraph.co.uk/business/2026/11/28/musks-spacex-ruin-night-sky-royal-astronomical-society/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/business/2026/11/28/musks-spacex-ruin-night-sky-royal-astronomical-society/</guid>
+<pubDate>Sat, 28 Nov 2026 18:00:00 +0000</pubDate>
+<category>SpaceX</category>
+<category>Space</category>
+<category>Astronomy</category>
+<category>Elon Musk</category>
+<category>Business</category>
+<category>Companies</category>
+<category>Standard</category>
 </item>
 <item>
 <title>Benjamin Netanyahu offers to step down in return for role in next Israeli government</title>
@@ -105,22 +450,6 @@
 <category>Business</category>
 <category>Companies</category>
 <category>Standard</category>
-</item>
-<item>
-<title>Qatar F1 Grand Prix qualifying live: latest updates from Lusail</title>
-<link>https://www.telegraph.co.uk/formula-1/2026/11/28/qatar-grand-prix-2026-qualifying-f1-live-latest-updates/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/formula-1/2026/11/28/qatar-grand-prix-2026-qualifying-f1-live-latest-updates/</guid>
-<pubDate>Sat, 28 Nov 2026 16:58:18 +0000</pubDate>
-<category>F1 live</category>
-<category>Formula 1 Grand Prix</category>
-<category>Qatar</category>
-<category>George Russell</category>
-<category>Lewis Hamilton</category>
-<category>Max Verstappen</category>
-<category>Apple News free</category>
-<category>Formula 1</category>
-<category>Sport</category>
-<category>US content</category>
 </item>
 <item>
 <title>Man, 48, arrested on suspicion of murdering teenage girl</title>
@@ -1028,326 +1357,6 @@
 <category>Sponsored</category>
 <category>Tesco summer 2026</category>
 <category>Apple News include</category>
-</item>
-<item>
-<title>Jolyon Maugham concedes defeat in battle with gender-critical barrister</title>
-<link>https://www.telegraph.co.uk/business/2026/11/27/jolyon-maugham-concedes-battle-gender-critical-barrister/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/business/2026/11/27/jolyon-maugham-concedes-battle-gender-critical-barrister/</guid>
-<pubDate>Fri, 27 Nov 2026 15:49:38 +0000</pubDate>
-<category>High Court</category>
-<category>Court cases</category>
-<category>Transgender</category>
-<category>Brexit</category>
-<category>Business</category>
-<category>Companies</category>
-<category>Standard</category>
-</item>
-<item>
-<title>This viral photo doesn’t show white replacement. It shows Britain’s legal lustre</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/this-viral-photo-doesnt-show-white-replacement/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/this-viral-photo-doesnt-show-white-replacement/</guid>
-<pubDate>Fri, 27 Nov 2026 15:49:15 +0000</pubDate>
-<category>England</category>
-<category>Inequality</category>
-<category>Careers</category>
-<category>Rupert Lowe</category>
-<category>Race</category>
-<category>Culture wars</category>
-<category>News</category>
-<category>Opinion</category>
-<category>Comment</category>
-</item>
-<item>
-<title>The secret Labour battle to replace Sadiq Khan</title>
-<link>https://www.telegraph.co.uk/politics/2026/11/27/the-secret-labour-battle-to-replace-sadiq-khan/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/11/27/the-secret-labour-battle-to-replace-sadiq-khan/</guid>
-<pubDate>Fri, 27 Nov 2026 15:45:48 +0000</pubDate>
-<category>Sadiq Khan</category>
-<category>James Cleverly</category>
-<category>Labour Party</category>
-<category>London mayoral election</category>
-<category>Dawn Butler</category>
-<category>News</category>
-<category>Politics</category>
-<category>UK News</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>‘Grandma Grinch’ rides mobility scooter to cut neighbour’s Christmas lights</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/grandma-grinch-rides-mobility-scooter-cut-christmas-lights/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/grandma-grinch-rides-mobility-scooter-cut-christmas-lights/</guid>
-<pubDate>Fri, 27 Nov 2026 15:31:16 +0000</pubDate>
-<category>Christmas lights</category>
-<category>Christmas decorations</category>
-<category>Crime</category>
-<category>Middlesbrough</category>
-<category>Christmas</category>
-<category>News</category>
-<category>UK News</category>
-<category>Live Priority</category>
-<category>Standard</category>
-</item>
-<item>
-<title>The Daily T investigates: Is AI going to kill us all?</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/daily-t-the-daily-t-investigates-is-ai-going-to-kill-us-all/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/daily-t-the-daily-t-investigates-is-ai-going-to-kill-us-all/</guid>
-<pubDate>Fri, 27 Nov 2026 15:30:00 +0000</pubDate>
-<category>The Daily T podcast</category>
-<category>Artificial Intelligence</category>
-<category>Big tech</category>
-<category>Nvidia</category>
-<category>Cyber attacks</category>
-<category>News</category>
-<category>Special exclusion</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>LGBT charity discriminated against Christian social worker Felix Ngole</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/lgbt-charity-discriminated-christian-social-worker-ngole/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/lgbt-charity-discriminated-christian-social-worker-ngole/</guid>
-<pubDate>Fri, 27 Nov 2026 15:19:14 +0000</pubDate>
-<category>Christianity</category>
-<category>High Court</category>
-<category>LGBTQ</category>
-<category>Barnsley</category>
-<category>News</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>The vegan case against the EU</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/the-vegan-case-against-the-eu/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/the-vegan-case-against-the-eu/</guid>
-<pubDate>Fri, 27 Nov 2026 15:09:02 +0000</pubDate>
-<category>Animal welfare</category>
-<category>European Union</category>
-<category>Brexit</category>
-<category>Farming</category>
-<category>Labour Party</category>
-<category>News</category>
-<category>Opinion</category>
-<category>Politics</category>
-<category>Politics</category>
-<category>Comment</category>
-</item>
-<item>
-<title>The five reasons Arsenal decided to sack Renee Slegers</title>
-<link>https://www.telegraph.co.uk/football/2026/11/27/five-reasons-arsenal-sack-slegers-wsl-team-spirit-transfers/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/27/five-reasons-arsenal-sack-slegers-wsl-team-spirit-transfers/</guid>
-<pubDate>Fri, 27 Nov 2026 15:08:48 +0000</pubDate>
-<category>Arsenal Women</category>
-<category>FA Women&#x27;s Super League</category>
-<category>Sport</category>
-<category>Football</category>
-<category>US content</category>
-<category>Women&#x27;s Football</category>
-<category>Women&#x27;s Sport</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Record flu season ‘driven by virus mutations’</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/record-flu-hospital-admissions-driven-by-virus-mutations/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/record-flu-hospital-admissions-driven-by-virus-mutations/</guid>
-<pubDate>Fri, 27 Nov 2026 14:54:27 +0000</pubDate>
-<category>Flu</category>
-<category>NHS (National Health Service)</category>
-<category>Vaccination</category>
-<category>UKHSA (UK Health Security Agency)</category>
-<category>Hospitals</category>
-<category>Sir Jim Mackey</category>
-<category>News</category>
-<category>UK News</category>
-<category>Health and Fitness</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Fans feel ‘played’ if films split books in two, says Hunger Games producer</title>
-<link>https://www.telegraph.co.uk/news/2026/11/27/audiences-hunger-games-two-films-nina-jacobson/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/27/audiences-hunger-games-two-films-nina-jacobson/</guid>
-<pubDate>Fri, 27 Nov 2026 14:42:00 +0000</pubDate>
-<category>Fiction books</category>
-<category>Media and Telecoms industry</category>
-<category>Hollywood</category>
-<category>News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Brighton council halts licensing scheme expansion after landlord revolt</title>
-<link>https://www.telegraph.co.uk/money/property/buy-to-let/brighton-council-halts-licensing-scheme-expansion/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/money/property/buy-to-let/brighton-council-halts-licensing-scheme-expansion/</guid>
-<pubDate>Fri, 27 Nov 2026 14:40:00 +0000</pubDate>
-<category>Buy to let</category>
-<category>Local councils</category>
-<category>Brighton</category>
-<category>Money</category>
-<category>Property</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Tyson Fury’s wife retracts schizophrenia claims with Joshua fight at risk</title>
-<link>https://www.telegraph.co.uk/boxing/2026/11/26/tyson-fury-wife-withdraws-schizophrenia-claim/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/boxing/2026/11/26/tyson-fury-wife-withdraws-schizophrenia-claim/</guid>
-<pubDate>Thu, 26 Nov 2026 23:37:19 +0000</pubDate>
-<category>Tyson Fury</category>
-<category>Mental health</category>
-<category>Boxing</category>
-<category>Sport</category>
-<category>Standard</category>
-</item>
-<item>
-<title>13 unique things to do in Dubai</title>
-<link>https://www.telegraph.co.uk/travel/explore-dubai/unique-things-to-do/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/travel/explore-dubai/unique-things-to-do/</guid>
-<pubDate>Thu, 26 Nov 2026 23:00:00 +0000</pubDate>
-<category>Sponsored</category>
-<category>Visit Dubai 2026</category>
-<category>Apple News include</category>
-<category>EIP</category>
-</item>
-<item>
-<title>Hundreds of flights cancelled as Thanksgiving storms batter US</title>
-<link>https://www.telegraph.co.uk/us/news/2026/11/26/thanksgiving-storms-batter-us/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/us/news/2026/11/26/thanksgiving-storms-batter-us/</guid>
-<pubDate>Thu, 26 Nov 2026 22:23:18 +0000</pubDate>
-<category>Weather</category>
-<category>Thanksgiving</category>
-<category>Flooding</category>
-<category>Snow</category>
-<category>Aviation</category>
-<category>News</category>
-<category>US News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Military cannot track down half its veteran reserves</title>
-<link>https://www.telegraph.co.uk/news/2026/11/26/military-cannot-track-down-half-veteran-reserves/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/26/military-cannot-track-down-half-veteran-reserves/</guid>
-<pubDate>Thu, 26 Nov 2026 21:07:16 +0000</pubDate>
-<category>British Army</category>
-<category>Royal Navy</category>
-<category>Royal Air Force</category>
-<category>Ministry of Defence</category>
-<category>Wes Streeting</category>
-<category>Artificial Intelligence</category>
-<category>News</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Best batteries 2026: Which brand lasts the longest?</title>
-<link>https://www.telegraph.co.uk/recommended/tech/best-batteries/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/recommended/tech/best-batteries/</guid>
-<pubDate>Thu, 26 Nov 2026 21:00:00 +0000</pubDate>
-<category>Things</category>
-<category>Recommended</category>
-<category>Recommended Tech</category>
-<category>Buying Guide</category>
-<category>Special exclusion</category>
-<category>Recommended</category>
-</item>
-<item>
-<title>Drug baron ran cocaine network from Spain while on probation</title>
-<link>https://www.telegraph.co.uk/news/2026/11/26/drug-baron-ran-cocaine-network-spain-on-probation/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/26/drug-baron-ran-cocaine-network-spain-on-probation/</guid>
-<pubDate>Thu, 26 Nov 2026 20:57:27 +0000</pubDate>
-<category>Metropolitan Police Service</category>
-<category>Costa Del Sol</category>
-<category>Drug trafficking</category>
-<category>Crime</category>
-<category>News</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Wife ‘used embezzled £5m for shopping spree to spite unfaithful husband’</title>
-<link>https://www.telegraph.co.uk/news/2026/11/26/yasmin-sarwar-embezzled-5m-spite-husband-cardiff/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/26/yasmin-sarwar-embezzled-5m-spite-husband-cardiff/</guid>
-<pubDate>Thu, 26 Nov 2026 20:53:52 +0000</pubDate>
-<category>Crime</category>
-<category>Court cases</category>
-<category>Cardiff</category>
-<category>Fraud</category>
-<category>News</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Labour to block ‘abusive’ lawsuits that silence whistleblowers</title>
-<link>https://www.telegraph.co.uk/news/2026/11/26/slapps-injunctions-al-fayed-sackman-whittingdale/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/26/slapps-injunctions-al-fayed-sackman-whittingdale/</guid>
-<pubDate>Thu, 26 Nov 2026 20:35:43 +0000</pubDate>
-<category>Court cases</category>
-<category>Libel</category>
-<category>Freedom of speech</category>
-<category>Sexual Assault</category>
-<category>John Whittingdale</category>
-<category>Labour Party</category>
-<category>News</category>
-<category>Politics</category>
-<category>Politics</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Kim Jong-un cuts off military aid to Putin</title>
-<link>https://www.telegraph.co.uk/world-news/2026/11/26/kim-jong-un-north-korea-cuts-military-aid-putin-russia/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/11/26/kim-jong-un-north-korea-cuts-military-aid-putin-russia/</guid>
-<pubDate>Thu, 26 Nov 2026 20:28:16 +0000</pubDate>
-<category>Kim Jong-un</category>
-<category>Vladimir Putin</category>
-<category>Russia-Ukraine war</category>
-<category>Ukraine</category>
-<category>Russia</category>
-<category>North Korea</category>
-<category>World News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Fight for London Mayor: I have more experience than Khan, says Cleverly</title>
-<link>https://www.telegraph.co.uk/news/2026/11/26/daily-t-fight-for-london-mayor-james-cleverly-sadiq-khan/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/11/26/daily-t-fight-for-london-mayor-james-cleverly-sadiq-khan/</guid>
-<pubDate>Thu, 26 Nov 2026 20:00:00 +0000</pubDate>
-<category>The Daily T podcast</category>
-<category>James Cleverly</category>
-<category>London mayoral election</category>
-<category>Sadiq Khan</category>
-<category>Kemi Badenoch</category>
-<category>Conservative Party</category>
-<category>News</category>
-<category>Special exclusion</category>
-<category>UK News</category>
-<category>Politics</category>
-<category>Standard</category>
-</item>
-<item>
-<title>A sticking-plaster solution to the deep neglect of Britain&#x27;s Armed Forces</title>
-<link>https://www.telegraph.co.uk/opinion/2026/11/26/sticking-plaster-solution-neglect-of-britain-armed-forces/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/opinion/2026/11/26/sticking-plaster-solution-neglect-of-britain-armed-forces/</guid>
-<pubDate>Thu, 26 Nov 2026 20:00:00 +0000</pubDate>
-<category>Ministry of Defence</category>
-<category>British Army</category>
-<category>Royal Navy</category>
-<category>Royal Air Force</category>
-<category>John Healey</category>
-<category>Opinion</category>
-<category>Letters</category>
-<category>US content</category>
-<category>Comment</category>
-</item>
-<item>
-<title>Watch: Turkish fans clash with police after pro-Palestine protest</title>
-<link>https://www.telegraph.co.uk/football/2026/11/26/watch-turkish-fans-clash-with-police-pro-palestine/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/11/26/watch-turkish-fans-clash-with-police-pro-palestine/</guid>
-<pubDate>Thu, 26 Nov 2026 19:48:48 +0000</pubDate>
-<category>Europa League</category>
-<category>Sport</category>
-<category>Football</category>
-<category>Standard</category>
 </item>
 </channel>
 </rss>

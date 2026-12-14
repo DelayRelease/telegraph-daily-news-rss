@@ -5,13 +5,226 @@
 <link>https://www.telegraph.co.uk/</link>
 <description>Latest stories from The Telegraph daily-news sitemap, converted to RSS. Source: https://www.telegraph.co.uk/custom/daily-news/sitemap.xml</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 17:56:39 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:01:00 +0000</lastBuildDate>
 <atom:link href="https://cdn.jsdelivr.net/gh/DelayRelease/telegraph-daily-news-rss@main/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
-<title>Sports Personality of the Year 2026 live: Harry Kane and Amy Hunt face off for top award</title>
+<title>Why are European trawlers left to plunder UK waters with impunity?</title>
+<link>https://www.telegraph.co.uk/opinion/2026/12/14/why-european-trawlers-left-plunder-uk-waters-impunity/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/opinion/2026/12/14/why-european-trawlers-left-plunder-uk-waters-impunity/</guid>
+<pubDate>Mon, 14 Dec 2026 00:01:00 +0000</pubDate>
+<category>Brexit</category>
+<category>Andy Burnham</category>
+<category>Fish</category>
+<category>Opinion</category>
+<category>Letters</category>
+<category>US content</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Ed Miliband hit in face by American football in Miami</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/ed-miliband-hit-in-face-american-football-miami/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/ed-miliband-hit-in-face-american-football-miami/</guid>
+<pubDate>Sun, 13 Dec 2026 23:39:12 +0000</pubDate>
+<category>Ed Miliband</category>
+<category>G20 Summit</category>
+<category>Andy Burnham</category>
+<category>News</category>
+<category>UK News</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Prostate problems diagnosed via app that listens to lavatory trips</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/prostate-problems-diagnosed-via-app-listens-lavatory-trips/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/prostate-problems-diagnosed-via-app-listens-lavatory-trips/</guid>
+<pubDate>Sun, 13 Dec 2026 22:17:08 +0000</pubDate>
+<category>Prostate Cancer</category>
+<category>Prostate Cancer Research</category>
+<category>Cancer</category>
+<category>Artificial Intelligence</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Claims are for anxiety, depression, bad backs and ADHD are out of control</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/most-new-disability-claims-are-for-anxiety-bad-backs/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/most-new-disability-claims-are-for-anxiety-bad-backs/</guid>
+<pubDate>Sun, 13 Dec 2026 22:05:00 +0000</pubDate>
+<category>Andy Burnham</category>
+<category>Universal Credit</category>
+<category>UK economy</category>
+<category>Department for Work &amp; Pensions</category>
+<category>News</category>
+<category>Opinion</category>
+<category>Comment</category>
+</item>
+<item>
+<title>Mauricio Pochettino: Something is not working at Man Utd</title>
+<link>https://www.telegraph.co.uk/football/2026/12/13/pochettino-something-is-not-working-at-man-utd/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/13/pochettino-something-is-not-working-at-man-utd/</guid>
+<pubDate>Sun, 13 Dec 2026 22:02:26 +0000</pubDate>
+<category>Mauricio Pochettino</category>
+<category>Manchester United FC</category>
+<category>Premier League</category>
+<category>Crystal Palace FC</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Most Britons oppose Burnham’s BBC tax</title>
+<link>https://www.telegraph.co.uk/politics/2026/12/13/most-britons-oppose-burnham-bbc-council-tax-labour/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/12/13/most-britons-oppose-burnham-bbc-council-tax-labour/</guid>
+<pubDate>Sun, 13 Dec 2026 22:00:00 +0000</pubDate>
+<category>BBC</category>
+<category>Andy Burnham</category>
+<category>Labour Party</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Majority of PIP benefit claims mention bad backs, ADHD or mental health</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/majority-pip-benefit-claims-bad-backs-adhd-mental-health/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/majority-pip-benefit-claims-bad-backs-adhd-mental-health/</guid>
+<pubDate>Sun, 13 Dec 2026 22:00:00 +0000</pubDate>
+<category>Benefits</category>
+<category>Andy Burnham</category>
+<category>Labour Party</category>
+<category>Attention deficit hyperactivity disorder (ADHD)</category>
+<category>Mental health</category>
+<category>Jobs and employment</category>
+<category>News</category>
+<category>Politics</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Dogs banned from Wigan pie-eating championships over cheating fears</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/wigan-dogs-ban-pie-eating-championships-cheating/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/wigan-dogs-ban-pie-eating-championships-cheating/</guid>
+<pubDate>Sun, 13 Dec 2026 21:56:05 +0000</pubDate>
+<category>Wigan</category>
+<category>Pies</category>
+<category>Dogs</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Desperate Man Utd self-destruct to lose relegation six-pointer</title>
+<link>https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/</guid>
+<pubDate>Sun, 13 Dec 2026 21:55:59 +0000</pubDate>
+<category>Crystal Palace FC</category>
+<category>Manchester United FC</category>
+<category>Mauricio Pochettino</category>
+<category>Premier League</category>
+<category>Bruno Fernandes</category>
+<category>Sir Jim Ratcliffe</category>
+<category>Apple News free</category>
+<category>Sport</category>
+<category>Football</category>
+<category>Live Priority</category>
+<category>US content</category>
+</item>
+<item>
+<title>Trump downplays Cuba invasion reports</title>
+<link>https://www.telegraph.co.uk/world-news/2026/12/13/trump-downplays-cuba-invasion-reports/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/12/13/trump-downplays-cuba-invasion-reports/</guid>
+<pubDate>Sun, 13 Dec 2026 21:43:32 +0000</pubDate>
+<category>Cuba</category>
+<category>Donald Trump</category>
+<category>Marco Rubio</category>
+<category>World News</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Strictly Come Dancing Semi-Final Sunday</title>
+<link>https://www.telegraph.co.uk/tv/2026/12/13/strictly-come-dancing-semi-final-sunday-recap/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/tv/2026/12/13/strictly-come-dancing-semi-final-sunday-recap/</guid>
+<pubDate>Sun, 13 Dec 2026 21:29:00 +0000</pubDate>
+<category>BBC</category>
+<category>Strictly Come Dancing</category>
+<category>Culture</category>
+<category>Television</category>
+<category>Television Editor&#x27;s Choice</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Burnham admits no minutes kept of Man City scandal meeting</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/pm-manchester-city-mayor-al-mubarak/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/pm-manchester-city-mayor-al-mubarak/</guid>
+<pubDate>Sun, 13 Dec 2026 21:05:43 +0000</pubDate>
+<category>Manchester City FC</category>
+<category>Andy Burnham</category>
+<category>Premier League</category>
+<category>Everton FC</category>
+<category>United Arab Emirates</category>
+<category>News</category>
+<category>Politics</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Prolific burglar stole from nurseries in crime spree</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/prolific-burglar-stole-from-nurseries-in-crime-spree/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/prolific-burglar-stole-from-nurseries-in-crime-spree/</guid>
+<pubDate>Sun, 13 Dec 2026 21:00:24 +0000</pubDate>
+<category>Crime</category>
+<category>Court cases</category>
+<category>DNA</category>
+<category>Metropolitan Police Service</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Racing’s demolition of much-changed Gloucester a damning indictment of Champions Cup</title>
+<link>https://www.telegraph.co.uk/rugby-union/2026/12/13/racing-demolition-gloucester-indictment-champions-cup/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/12/13/racing-demolition-gloucester-indictment-champions-cup/</guid>
+<pubDate>Sun, 13 Dec 2026 20:29:30 +0000</pubDate>
+<category>Gloucester Rugby</category>
+<category>Racing 92</category>
+<category>European Rugby Champions Cup</category>
+<category>Rugby Union</category>
+<category>Sport</category>
+<category>Standard</category>
+</item>
+<item>
+<title>BP on brink of North Sea exit after 60 years</title>
+<link>https://www.telegraph.co.uk/business/2026/12/13/bp-brink-north-sea-exit-after-60-years/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/business/2026/12/13/bp-brink-north-sea-exit-after-60-years/</guid>
+<pubDate>Sun, 13 Dec 2026 20:01:56 +0000</pubDate>
+<category>North Sea oil</category>
+<category>Windfall tax</category>
+<category>British Petroleum</category>
+<category>Net Zero</category>
+<category>Business</category>
+<category>Companies</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Burnham to confront Putin at G20</title>
+<link>https://www.telegraph.co.uk/world-news/2026/12/13/burnham-to-confront-putin-at-g20/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/12/13/burnham-to-confront-putin-at-g20/</guid>
+<pubDate>Sun, 13 Dec 2026 20:00:00 +0000</pubDate>
+<category>Andy Burnham</category>
+<category>Donald Trump</category>
+<category>Vladimir Putin</category>
+<category>Russia-Ukraine war</category>
+<category>Russia</category>
+<category>G20 Summit</category>
+<category>World News</category>
+<category>News</category>
+<category>US content</category>
+<category>Top Story</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Sports Personality of the Year 2026 live: Harry Kane crowned winner of BBC award</title>
 <link>https://www.telegraph.co.uk/sport/2026/12/13/bbc-sports-personality-of-the-year-live-harry-kane/</link>
 <guid isPermaLink="true">https://www.telegraph.co.uk/sport/2026/12/13/bbc-sports-personality-of-the-year-live-harry-kane/</guid>
-<pubDate>Sun, 13 Dec 2026 17:56:39 +0000</pubDate>
+<pubDate>Sun, 13 Dec 2026 19:40:47 +0000</pubDate>
 <category>Sports Personality of the Year</category>
 <category>Rory McIlroy</category>
 <category>Harry Kane</category>
@@ -20,6 +233,143 @@
 <category>BBC</category>
 <category>Apple News free</category>
 <category>Live Priority</category>
+</item>
+<item>
+<title>Breakthrough star of French elections cites Churchill in debut rally</title>
+<link>https://www.telegraph.co.uk/world-news/2026/12/13/breakthrough-star-french-elections-cites-churchill-rally/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/12/13/breakthrough-star-french-elections-cites-churchill-rally/</guid>
+<pubDate>Sun, 13 Dec 2026 19:39:41 +0000</pubDate>
+<category>Marine Le Pen</category>
+<category>Jean-Luc Melenchon</category>
+<category>France</category>
+<category>Europe</category>
+<category>World News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Policeman fired for calling people he thought were foreign ‘guests in UK’</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/met-police-pc-luke-smith-racism/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/met-police-pc-luke-smith-racism/</guid>
+<pubDate>Sun, 13 Dec 2026 19:33:42 +0000</pubDate>
+<category>Metropolitan Police Service</category>
+<category>Police</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>What your role in the school nativity says about your politics</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/school-nativity-roles-politics/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/school-nativity-roles-politics/</guid>
+<pubDate>Sun, 13 Dec 2026 19:31:58 +0000</pubDate>
+<category>Christmas</category>
+<category>Labour Party</category>
+<category>Conservative Party</category>
+<category>Green Party</category>
+<category>Reform UK</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Ordnance Survey in row with Welsh nationalists over ‘invented’ place names</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/ordnance-survey-row-wales-invented-place-name/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/ordnance-survey-row-wales-invented-place-name/</guid>
+<pubDate>Sun, 13 Dec 2026 19:27:11 +0000</pubDate>
+<category>Wales</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Jackson and Manzambi tear Coventry to shreds in exciting new Aston Villa team</title>
+<link>https://www.telegraph.co.uk/football/2026/12/13/jackson-and-manzambi-tear-coventry-to-shreds/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/13/jackson-and-manzambi-tear-coventry-to-shreds/</guid>
+<pubDate>Sun, 13 Dec 2026 18:56:00 +0000</pubDate>
+<category>Aston Villa FC</category>
+<category>Coventry City FC</category>
+<category>Unai Emery</category>
+<category>Frank Lampard</category>
+<category>Premier League</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Serbia munitions blast leaves ‘strategic hole’ in European defence</title>
+<link>https://www.telegraph.co.uk/world-news/2026/12/13/serbia-munitions-blast-leaves-strategic-hole-in-european-de/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/12/13/serbia-munitions-blast-leaves-strategic-hole-in-european-de/</guid>
+<pubDate>Sun, 13 Dec 2026 18:54:34 +0000</pubDate>
+<category>Serbia</category>
+<category>Defence industry</category>
+<category>Nato (North Atlantic Treaty Organization)</category>
+<category>World News</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Man City appeal against Premier League cheating to begin on Monday</title>
+<link>https://www.telegraph.co.uk/football/2026/12/13/man-city-appeal-premier-league-cheating-begin-monday/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/13/man-city-appeal-premier-league-cheating-begin-monday/</guid>
+<pubDate>Sun, 13 Dec 2026 18:23:56 +0000</pubDate>
+<category>Man City vs Premier League legal cases</category>
+<category>Manchester City FC</category>
+<category>Premier League</category>
+<category>Sport</category>
+<category>Football</category>
+<category>US content</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Nowak killer’s mother seeks taxpayer-funded legal aid to stay in Britain</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/henry-nowak-vickrum-digwa-mother-legal-aid-stay-britain/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/henry-nowak-vickrum-digwa-mother-legal-aid-stay-britain/</guid>
+<pubDate>Sun, 13 Dec 2026 18:21:19 +0000</pubDate>
+<category>Henry Nowak</category>
+<category>Crime</category>
+<category>Deportation</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Red squirrel given oxygen and nursed back to health after being run over in Jersey</title>
+<link>https://www.telegraph.co.uk/news/2026/12/13/red-squirrel-oxygen-nursed-health-run-over-jersey/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/13/red-squirrel-oxygen-nursed-health-run-over-jersey/</guid>
+<pubDate>Sun, 13 Dec 2026 18:20:01 +0000</pubDate>
+<category>Squirrels</category>
+<category>Jersey</category>
+<category>Wildlife</category>
+<category>Animal welfare</category>
+<category>News</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Burnham warned against ‘ridiculous’ bailout for struggling housebuilders</title>
+<link>https://www.telegraph.co.uk/business/2026/12/13/andy-burnham-warned-bailout-struggling-housebuilders/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/business/2026/12/13/andy-burnham-warned-bailout-struggling-housebuilders/</guid>
+<pubDate>Sun, 13 Dec 2026 18:08:03 +0000</pubDate>
+<category>UK economy</category>
+<category>Property and construction industry</category>
+<category>Housing market</category>
+<category>Crest Nicholson</category>
+<category>Andy Burnham</category>
+<category>Business</category>
+<category>Companies</category>
+<category>Standard</category>
+</item>
+<item>
+<title>Healey lobbies Nato to include private defence spending in 3.5 per cent target</title>
+<link>https://www.telegraph.co.uk/politics/2026/12/13/chancellor-national-wealth-fund-gdp-treasury/</link>
+<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/12/13/chancellor-national-wealth-fund-gdp-treasury/</guid>
+<pubDate>Sun, 13 Dec 2026 18:00:00 +0000</pubDate>
+<category>Defence industry</category>
+<category>Ministry of Defence</category>
+<category>HM Treasury</category>
+<category>Nato (North Atlantic Treaty Organization)</category>
+<category>News</category>
+<category>Politics</category>
+<category>UK News</category>
+<category>US content</category>
+<category>Live Priority</category>
+<category>Standard</category>
 </item>
 <item>
 <title>Martin Odegaard the architect as Arsenal go from ‘crisis’ to six points clear</title>
@@ -65,23 +415,6 @@
 <category>Opinion</category>
 <category>Telegraph View</category>
 <category>Comment</category>
-</item>
-<item>
-<title>Crystal Palace vs Man Utd live: Score and Premier League updates</title>
-<link>https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/</guid>
-<pubDate>Sun, 13 Dec 2026 17:29:18 +0000</pubDate>
-<category>Crystal Palace FC</category>
-<category>Manchester United FC</category>
-<category>Mauricio Pochettino</category>
-<category>Premier League</category>
-<category>Bruno Fernandes</category>
-<category>Sir Jim Ratcliffe</category>
-<category>Apple News free</category>
-<category>Sport</category>
-<category>Football</category>
-<category>Live Priority</category>
-<category>US content</category>
 </item>
 <item>
 <title>An Aga is a splendid thing. Just not for cooking with</title>
@@ -995,368 +1328,6 @@
 <category>Apple News include</category>
 <category>Betting editorial football</category>
 <category>Betting editorial</category>
-</item>
-<item>
-<title>Alex Gibney, the documentary-maker taking on Elon Musk</title>
-<link>https://www.telegraph.co.uk/films/2026/12/12/alex-gibney-elon-musk-documentary/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/films/2026/12/12/alex-gibney-elon-musk-documentary/</guid>
-<pubDate>Sat, 12 Dec 2026 15:01:00 +0000</pubDate>
-<category>Documentary</category>
-<category>Elon Musk</category>
-<category>Donald Trump</category>
-<category>What to watch</category>
-<category>SpaceX</category>
-<category>Tesla</category>
-<category>Culture</category>
-<category>Film</category>
-<category>Culture Editor&#x27;s Choice</category>
-<category>Film interviews</category>
-<category>US content</category>
-<category>Robbie Collin</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Hotel du Cap-Eden-Roc is taking a stand against snap-happy influencers – more should follow suit</title>
-<link>https://www.telegraph.co.uk/travel/news/hotel-du-cap-eden-roc-banned-taking-photographs-influencers/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/travel/news/hotel-du-cap-eden-roc-banned-taking-photographs-influencers/</guid>
-<pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
-<category>France</category>
-<category>Venice</category>
-<category>Social media</category>
-<category>Online influencers</category>
-<category>Taj Mahal</category>
-<category>Vatican City and Holy See</category>
-<category>News</category>
-<category>Travel</category>
-<category>US content</category>
-<category>Travel Priority</category>
-<category>Comment</category>
-</item>
-<item>
-<title>Syrian refugee who met the King jailed for rape</title>
-<link>https://www.telegraph.co.uk/news/2026/12/12/syrian-refugee-who-met-the-king-jailed-for-rape/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/12/syrian-refugee-who-met-the-king-jailed-for-rape/</guid>
-<pubDate>Sat, 12 Dec 2026 15:00:00 +0000</pubDate>
-<category>Syria</category>
-<category>Migrants</category>
-<category>Home Office</category>
-<category>Sexual Assault</category>
-<category>News</category>
-<category>Sunday Telegraph News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Let’s not play political football with our new curriculum</title>
-<link>https://www.telegraph.co.uk/news/2026/12/12/lets-not-play-political-football-with-our-new-curriculum/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/12/lets-not-play-political-football-with-our-new-curriculum/</guid>
-<pubDate>Sat, 12 Dec 2026 14:44:59 +0000</pubDate>
-<category>National curriculum</category>
-<category>Lucy Powell</category>
-<category>Labour Party</category>
-<category>Artificial Intelligence</category>
-<category>News</category>
-<category>Opinion</category>
-<category>Comment</category>
-</item>
-<item>
-<title>Hundreds of Christmas turkeys incinerated because of vet shortage</title>
-<link>https://www.telegraph.co.uk/news/2026/12/12/hundreds-christmas-turkeys-incinerated-vet-shortage/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/12/hundreds-christmas-turkeys-incinerated-vet-shortage/</guid>
-<pubDate>Sat, 12 Dec 2026 14:23:37 +0000</pubDate>
-<category>Turkeys</category>
-<category>Farming</category>
-<category>Christmas</category>
-<category>Food Standards Agency</category>
-<category>News</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>The Ringo Starr film so bad it helped break up the Beatles</title>
-<link>https://www.telegraph.co.uk/films/2026/12/12/ringo-starr-magic-christian-beatles/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/films/2026/12/12/ringo-starr-magic-christian-beatles/</guid>
-<pubDate>Sat, 12 Dec 2026 14:00:00 +0000</pubDate>
-<category>The Beatles</category>
-<category>Ringo Starr</category>
-<category>John Lennon</category>
-<category>Paul McCartney</category>
-<category>Princess Margaret</category>
-<category>Cinemas</category>
-<category>Culture</category>
-<category>Film</category>
-<category>Culture Editor&#x27;s Choice</category>
-<category>Music</category>
-<category>US content</category>
-<category>Film Top Stories</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Tyson Fury vs Anthony Joshua live: build-up and updates to title fight in Cardiff</title>
-<link>https://www.telegraph.co.uk/boxing/2026/12/11/tyson-fury-vs-anthony-joshua-live-updates-cardiff-fight</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/boxing/2026/12/11/tyson-fury-vs-anthony-joshua-live-updates-cardiff-fight</guid>
-<pubDate>Fri, 11 Dec 2026 23:56:39 +0000</pubDate>
-<category>Anthony Joshua vs Tyson Fury</category>
-<category>Tyson Fury</category>
-<category>Anthony Joshua</category>
-<category>Cardiff</category>
-<category>Apple News free</category>
-<category>Boxing</category>
-<category>Sport</category>
-<category>US content</category>
-<category>Top Story</category>
-</item>
-<item>
-<title>Trump’s AI makeover of Lincoln Memorial horrifies architects</title>
-<link>https://www.telegraph.co.uk/us/news/2026/12/11/trumps-ai-makeover-lincoln-memorial-horrifies-architects/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/us/news/2026/12/11/trumps-ai-makeover-lincoln-memorial-horrifies-architects/</guid>
-<pubDate>Fri, 11 Dec 2026 23:01:34 +0000</pubDate>
-<category>Washington D.C.</category>
-<category>Donald Trump</category>
-<category>News</category>
-<category>US News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Freeman injury takes gloss off Saints victory and gives Borthwick cause for concern</title>
-<link>https://www.telegraph.co.uk/rugby-union/2026/12/11/stade-francais-vs-northampton-score-updates-champions-cup/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/12/11/stade-francais-vs-northampton-score-updates-champions-cup/</guid>
-<pubDate>Fri, 11 Dec 2026 22:45:33 +0000</pubDate>
-<category>European Rugby Champions Cup</category>
-<category>Northampton Saints</category>
-<category>Stade Francais Paris</category>
-<category>Apple News free</category>
-<category>Rugby Union</category>
-<category>Sport</category>
-</item>
-<item>
-<title>Van Dijk can talk to foreign clubs in 20 days – Liverpool cannot afford to lose him</title>
-<link>https://www.telegraph.co.uk/football/2026/12/11/van-dijk-foreign-clubs-20-days-iverpool-cannot-lose-him/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/football/2026/12/11/van-dijk-foreign-clubs-20-days-iverpool-cannot-lose-him/</guid>
-<pubDate>Fri, 11 Dec 2026 22:30:00 +0000</pubDate>
-<category>Virgil van Dijk</category>
-<category>Liverpool FC</category>
-<category>Premier League</category>
-<category>Sport</category>
-<category>Football</category>
-<category>US content</category>
-<category>Comment</category>
-</item>
-<item>
-<title>Luke Littler cruises into second round of World Darts Championship</title>
-<link>https://www.telegraph.co.uk/darts/2026/12/11/littler-vs-kist-live-score-updates-world-darts-championship/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/darts/2026/12/11/littler-vs-kist-live-score-updates-world-darts-championship/</guid>
-<pubDate>Fri, 11 Dec 2026 22:18:34 +0000</pubDate>
-<category>World Darts Championship</category>
-<category>Luke Littler</category>
-<category>Darts</category>
-<category>Apple News free</category>
-<category>Sport</category>
-</item>
-<item>
-<title>Burnham attended 54 events linked to Man City, dossier reveals</title>
-<link>https://www.telegraph.co.uk/politics/2026/12/11/burnham-man-city-dossier-published/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/12/11/burnham-man-city-dossier-published/</guid>
-<pubDate>Fri, 11 Dec 2026 21:46:10 +0000</pubDate>
-<category>Andy Burnham</category>
-<category>Manchester City FC</category>
-<category>Manchester</category>
-<category>Apple News free</category>
-<category>News</category>
-<category>Politics</category>
-<category>UK News</category>
-</item>
-<item>
-<title>Burnham asked Man City owner to lobby chancellor for cash</title>
-<link>https://www.telegraph.co.uk/politics/2026/12/11/burnham-asked-man-city-owner-to-lobby-chancellor-for-cash/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/12/11/burnham-asked-man-city-owner-to-lobby-chancellor-for-cash/</guid>
-<pubDate>Fri, 11 Dec 2026 21:35:56 +0000</pubDate>
-<category>Andy Burnham</category>
-<category>Manchester City FC</category>
-<category>Downing Street</category>
-<category>Greater Manchester</category>
-<category>United Arab Emirates</category>
-<category>Rishi Sunak</category>
-<category>News</category>
-<category>Politics</category>
-<category>UK News</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Hegseth loses battle to punish senator over ‘don’t follow orders’ video</title>
-<link>https://www.telegraph.co.uk/us/politics/2026/12/11/hegseth-loses-punish-senator-over-dont-follow-orders-video/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/us/politics/2026/12/11/hegseth-loses-punish-senator-over-dont-follow-orders-video/</guid>
-<pubDate>Fri, 11 Dec 2026 21:32:36 +0000</pubDate>
-<category>Pete Hegseth</category>
-<category>US Politics</category>
-<category>US content</category>
-<category>Politics</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Gunman, 19, kills one in attack on Milwaukee mosque</title>
-<link>https://www.telegraph.co.uk/us/news/2026/12/11/shooting-at-milwaukee-islamic-centre/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/us/news/2026/12/11/shooting-at-milwaukee-islamic-centre/</guid>
-<pubDate>Fri, 11 Dec 2026 21:12:46 +0000</pubDate>
-<category>US Politics</category>
-<category>Islam</category>
-<category>Wisconsin</category>
-<category>News</category>
-<category>US News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Fury vs Joshua free bets and offers: Best bonuses for title fight</title>
-<link>https://www.telegraph.co.uk/betting/boxing/fury-vs-joshua-offers-best-free-bets-2026/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/betting/boxing/fury-vs-joshua-offers-best-free-bets-2026/</guid>
-<pubDate>Fri, 11 Dec 2026 21:00:00 +0000</pubDate>
-<category>Google AMP Exclusion</category>
-<category>Apple News include</category>
-<category>Betting boxing</category>
-<category>Betting</category>
-<category>Betting editorial</category>
-<category>Boxing editorial</category>
-</item>
-<item>
-<title>Mosque hosted sermon claiming women cannot be raped by husbands</title>
-<link>https://www.telegraph.co.uk/news/2026/12/11/mosque-hosted-sermon-women-husband/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/11/mosque-hosted-sermon-women-husband/</guid>
-<pubDate>Fri, 11 Dec 2026 20:34:04 +0000</pubDate>
-<category>Luton</category>
-<category>Sexual Assault</category>
-<category>Extremism</category>
-<category>Violence against women</category>
-<category>Islam</category>
-<category>News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Burnham: I&#x27;m stockpiling to be ready for decade of threats</title>
-<link>https://www.telegraph.co.uk/news/2026/12/11/burnham-exclusive-interview-decade-threats/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/11/burnham-exclusive-interview-decade-threats/</guid>
-<pubDate>Fri, 11 Dec 2026 20:31:15 +0000</pubDate>
-<category>Andy Burnham</category>
-<category>Cyber defence</category>
-<category>Russia-Ukraine war</category>
-<category>Vladimir Putin</category>
-<category>Volodymyr Zelensky</category>
-<category>G20 Summit</category>
-<category>News</category>
-<category>Politics</category>
-<category>US content</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Rochdale gang who treated teenage girls as ‘sex slaves’ found guilty</title>
-<link>https://www.telegraph.co.uk/news/2026/12/11/rochdale-gang-guilty-treated-girls-sex-slaves/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/11/rochdale-gang-guilty-treated-girls-sex-slaves/</guid>
-<pubDate>Fri, 11 Dec 2026 20:18:05 +0000</pubDate>
-<category>Rochdale</category>
-<category>Grooming gangs scandal</category>
-<category>Court cases</category>
-<category>Sexual Assault</category>
-<category>Crime</category>
-<category>Greater Manchester Police</category>
-<category>News</category>
-<category>UK News</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Israel orders detention for violent West Bank settlers</title>
-<link>https://www.telegraph.co.uk/world-news/2026/12/11/israel-orders-detention-violent-settlers-west-bank/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/world-news/2026/12/11/israel-orders-detention-violent-settlers-west-bank/</guid>
-<pubDate>Fri, 11 Dec 2026 20:01:05 +0000</pubDate>
-<category>Israel</category>
-<category>Palestine</category>
-<category>Ed Miliband</category>
-<category>Gadi Eisenkot</category>
-<category>Benjamin Netanyahu</category>
-<category>World News</category>
-<category>UK News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Why can’t Royal Mail provide a better service in the run-up to Christmas?</title>
-<link>https://www.telegraph.co.uk/opinion/2026/12/11/why-cant-royal-mail-provide-better-service-run-up-christmas/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/opinion/2026/12/11/why-cant-royal-mail-provide-better-service-run-up-christmas/</guid>
-<pubDate>Fri, 11 Dec 2026 19:51:23 +0000</pubDate>
-<category>Royal Mail</category>
-<category>Christmas</category>
-<category>Opinion</category>
-<category>Letters</category>
-<category>US content</category>
-<category>Comment</category>
-</item>
-<item>
-<title>JK Rowling will not attend Harry Potter series premiere</title>
-<link>https://www.telegraph.co.uk/news/2026/12/11/jk-rowling-not-attend-harry-potter-tv-series-premiere-hbo/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/11/jk-rowling-not-attend-harry-potter-tv-series-premiere-hbo/</guid>
-<pubDate>Fri, 11 Dec 2026 19:37:26 +0000</pubDate>
-<category>Harry Potter</category>
-<category>JK Rowling</category>
-<category>Transgender</category>
-<category>Film industry</category>
-<category>HBO</category>
-<category>News</category>
-<category>UK News</category>
-<category>US content</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Collapse of rugby’s concussion lawsuit was a long time coming</title>
-<link>https://www.telegraph.co.uk/rugby-union/2026/12/11/rugby-concussion-lawsuit-fell-apart-vickery-thompson-cte/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/rugby-union/2026/12/11/rugby-concussion-lawsuit-fell-apart-vickery-thompson-cte/</guid>
-<pubDate>Fri, 11 Dec 2026 19:33:55 +0000</pubDate>
-<category>Rugby concussion</category>
-<category>RFU</category>
-<category>World Rugby</category>
-<category>Rugby Union</category>
-<category>Sport</category>
-<category>Top Story</category>
-<category>Standard</category>
-</item>
-<item>
-<title>Remembering The Telegraph’s Charles Spencer, my fiercely funny friend and mentor</title>
-<link>https://www.telegraph.co.uk/theatre/what-to-see/charles-spencer-telegraph-tribute/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/theatre/what-to-see/charles-spencer-telegraph-tribute/</guid>
-<pubDate>Fri, 11 Dec 2026 19:28:48 +0000</pubDate>
-<category>Judi Dench</category>
-<category>Nicole Kidman</category>
-<category>Theatre</category>
-<category>Culture</category>
-<category>Comment</category>
-</item>
-<item>
-<title>It’s ‘take out the trash day’ at Downing Street</title>
-<link>https://www.telegraph.co.uk/news/2026/12/11/its-take-out-the-trash-day-at-downing-street/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/news/2026/12/11/its-take-out-the-trash-day-at-downing-street/</guid>
-<pubDate>Fri, 11 Dec 2026 19:28:18 +0000</pubDate>
-<category>Andy Burnham</category>
-<category>Manchester City FC</category>
-<category>Downing Street</category>
-<category>Keir Starmer</category>
-<category>News</category>
-<category>Opinion</category>
-<category>Politics</category>
-<category>Politics</category>
-<category>Comment</category>
-</item>
-<item>
-<title>Zarah Sultana quits Your Party</title>
-<link>https://www.telegraph.co.uk/politics/2026/12/11/zarah-sultana-quits-your-party/</link>
-<guid isPermaLink="true">https://www.telegraph.co.uk/politics/2026/12/11/zarah-sultana-quits-your-party/</guid>
-<pubDate>Fri, 11 Dec 2026 19:27:07 +0000</pubDate>
-<category>Zarah Sultana</category>
-<category>Your Party</category>
-<category>Jeremy Corbyn</category>
-<category>News</category>
-<category>Politics</category>
-<category>UK News</category>
-<category>Standard</category>
 </item>
 </channel>
 </rss>
